@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#fff;background:#0A0F1E}
+body.feed{height:1350px} body.story{height:1920px}
+h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.02}
+.area{position:absolute;left:72px;width:936px;display:flex;flex-direction:column;z-index:5}
+.feed .area{top:72px;height:1206px} .story .area{top:278px;height:962px}
+.pe{margin-top:auto;display:flex;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:16px;font:700 27px Inter,sans-serif}
+.marca img{height:50px} .chip{background:#0A0F1E;border-radius:14px;padding:9px 12px;display:flex}
+.chip img{height:40px}
+.btn{font:800 36px 'Plus Jakarta Sans',sans-serif;background:#E3B341;color:#0A0F1E;border-radius:999px;padding:26px 42px;white-space:nowrap}
+.escuro{background:#0A0F1E;color:#fff}
+.ouro{color:#E3B341}
+.arte{position:absolute;inset:0;z-index:1}
