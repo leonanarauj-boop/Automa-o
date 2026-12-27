@@ -9,7 +9,7 @@ O status abaixo pode estar atrasado: confira sempre o Instagram e o Metricool an
 | Penal #1 | Lei de Drogas, Tema 506 | Pronto no canvas, NÃO postar sem o Leonan pedir |
 | Penal #2 | Furto x roubo | Postado 24/12/2026 |
 | Processo Penal #1 | Flagrante | Postado 17/12/2026 |
-| Processo Penal #2 | Preventiva x temporária | Estoque: artes/na-pratica/processo-penal-2-preventiva-temporaria |
+| Processo Penal #2 | Preventiva x temporária | Postado 26/12/2026 |
 | Processo Civil #1 | Prazos e recesso | Postado 15/12/2026 |
 | Processo Civil #2 | Citação x intimação | Agendado 28/12/2026 |
 | Constitucional #1 | Entrada em domicílio | Postado 13/12/2026 |
